@@ -1,1 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+:root{
+  --golden: #e1ca96ff;
+  --darken-mode: hsl(220deg, 16%, 16%);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--darken-mode);
+  color: var(--golden);
+}
